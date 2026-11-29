@@ -15,6 +15,7 @@ body {
     position: relative;
     font-weight: bold;
     font-style: italic;
+    border-radius: 5px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 .topbar h1{
@@ -26,9 +27,28 @@ body {
     text-transform: uppercase;
     font-family: Arial, sans-serif
 }
+.wrap{
+  padding: 20px;
+}
 .promise {
   text-align: center;
   color: #3b5bdb;
   font-weight: bold;
   margin-bottom: 30px;
+  font-family: Courier New, monospace;
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+.box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 600px;
+    margin: 0 auto;
+    border-style: double;
+    border-color: #3b5bdb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
