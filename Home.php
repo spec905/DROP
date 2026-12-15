@@ -139,7 +139,7 @@ $stmt->close();
                     <p class="empty">Nothing waiting.DROP something above.</p>
                     <?php endif ; ?>
                 <?php foreach($pending as $p): ?>
-                    <form class="card proposal" action="home.php" method="post">
+                    <form class="card-proposal" action="home.php" method="post">
                         <input type="hidden" name="id" value="<?= (int) $p['id']; ?>">
                         <label>Task</label>
                         <input type="text" name="title" value="<?= htmlspecialchars($p['title']); ?>" required>
@@ -160,7 +160,7 @@ $stmt->close();
                     <p class="empty">No tasks yet.Approved proposals show up here.</p>
                 <?php endif ; ?>
                 <?php foreach ($tasks as $t): ?>
-                    <div class="card task <?= $t['done'] ? 'done' : ''; ?>">
+                    <div class="card-task <?= $t['done'] ? 'done' : ''; ?>">
                         <div>
                             <div class="task-title">
                                 <?= htmlspecialchars($t['title']); ?>

@@ -15,11 +15,13 @@ body {
     position: relative;
     font-weight: bold;
     font-style: italic;
+    text-shadow:none;
     border-radius: 5px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 .topbar h1{
-    color: #1f0e0e;
+    color: #302757;
+    text-shadow: 3px 2px #8ec9c8;
     font-weight: bold;
     letter-spacing:3px;
     bottom: -18px;
@@ -29,6 +31,11 @@ body {
 }
 .wrap{
   padding: 20px;
+ text-align: center;
+ margin:auto; 
+}
+.wrap a{
+  color:#0b1258;
 }
 .promise {
   text-align: center;
@@ -39,7 +46,7 @@ body {
   margin-bottom: 20px;
   margin-top: 5px;
 }
-.box {
+.box, .card-proposal {
     background-color: white;
     padding: 20px;
     border-radius: 15px;
@@ -52,3 +59,86 @@ body {
     align-items: center;
     text-align: center;
 }
+.box textarea{
+    width: 100%;
+    border-color: #3b5bdb;
+  box-sizing: border-box;
+  padding: 12px;
+  background: #05177a38;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  content:Palatino, URW Palladio L, serif;
+}
+.dbtn{
+  background-color: #3b5bdb;
+  color:#8ec9c8;
+  padding: 10px 20px;
+  border-radius: 7px;
+  font-size: 18px;
+  font-family:  Georgia, serif;
+  cursor: pointer;
+}
+.dbtn:hover{
+  background-color: #0d1431;
+}
+.title{
+  color: #6561a7;
+  font-family:Bradley Hand, cursive;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+}
+.card-proposal input{
+  width: 50%;
+  box-sizing: border-box;
+  padding: 12px;
+  background: #05177a38;
+  border-radius: 6px;
+  border-color: #80a7f5;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.card-proposal label{
+  color:rgb(50, 12, 82);
+  font-family: URW Chancery L, cursive;
+}
+.btn-approve, .btn-small{
+  background-color: #1ed445;
+  color:#22236d;
+  padding: 6px 8px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-family:  Georgia, serif;
+  cursor: pointer;
+}
+.btn-dismiss{
+  background-color: #d47637;
+  color:#22236d;
+  padding: 6px 8px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-family:  Georgia, serif;
+  cursor: pointer;
+}
+.card-task{
+  background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    margin: 0 auto;
+    border-style: double;
+    border-color: #3b5bdb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.task-title{
+  color: #2f7c52;
+  font-family:Georgia, serif;
+  font-weight: 600;
+  font-size: 32px;
+  }
+  .task-date{
+    font-family:Arial Narrow, sans-seri;
+  }
